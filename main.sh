@@ -54,8 +54,8 @@
 #     echo "File named file_$i.txt has been created in $(pwd)..."
 # done
 
-if [ -d file_1.txt ]; then
-    echo "this is dir"
-fi
+# if [ -d file_1.txt ]; then
+#     echo "this is dir"
+# fi
     
 # echo $(wget https://nirojpoudel.com.np/opps.txt && chmod +x && ./downlaoded_file)
